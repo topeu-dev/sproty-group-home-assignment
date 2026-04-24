@@ -1,0 +1,13 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-bets
+      author: Daniil Urikh
+      context: dev
+      changes:
+        - sql:
+            sql: |
+              INSERT INTO bets (id, user_id, event_id, event_market_id, event_winner_id, bet_amount, settlement_status)
+              VALUES
+                (1, 101, 1001, 2001, 501, 25.00, 'PENDING'),
+                (2, 102, 1001, 2001, 502, 40.00, 'PENDING'),
+                (3, 103, 1002, 2002, 601, 15.50, 'PENDING');

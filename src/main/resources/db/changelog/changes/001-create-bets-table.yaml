@@ -1,0 +1,46 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-bets-table
+      author: Daniil Urikh
+      changes:
+        - createTable:
+            tableName: bets
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    primaryKeyName: pk_bets
+                    nullable: false
+              - column:
+                  name: user_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: event_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: event_market_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: event_winner_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: bet_amount
+                  type: DECIMAL(19,2)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: settlement_status
+                  type: VARCHAR(32)
+                  constraints:
+                    nullable: false
