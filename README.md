@@ -44,8 +44,6 @@ Run the app:
 ./gradlew bootRun
 ```
 
-The app uses `localhost:9092` by default.
-
 ## Example Request
 
 ```bash
